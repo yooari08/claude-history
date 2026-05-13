@@ -3,10 +3,11 @@
 ---
 
 ## 2026-05-13
-> history.md 요약 형식 개선 및 17:55 자동 병합 루틴 설정
+> history.md 요약 형식 개선, GitHub 저장소 연동 및 17:55 자동 병합 루틴 설정
 
 - [08:51] react-wizard — FrontForge v1.10 이후 작업 세션 시작
-- [~09:00] claude — history.md 병합 업데이트 및 날짜별 요약 형식 추가
+- [09:01~09:46] claude — history.md 날짜별 요약 추가, GitHub(yooari08/claude-history) 연동 및 원격 루틴 설정
+- [13:53~15:10] react-wizard — 작업 세션
 
 ---
 
